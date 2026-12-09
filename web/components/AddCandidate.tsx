@@ -47,7 +47,9 @@ export function AddCandidate({ busy, onSubmit, onClose }: { busy: boolean; onSub
           <input name="name" value={form.name} onChange={set("name")} required minLength={2} />
         </label>
         <label>
-          Email <span className="muted">(optional)</span>
+          <span>
+            Email <span className="muted">(optional)</span>
+          </span>
           <input name="email" type="email" value={form.email} onChange={set("email")} />
         </label>
         <label>
